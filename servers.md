@@ -22,6 +22,10 @@
     is an [armadietto](https://github.com/remotestorage/armadietto/) fork
     with middleware extensions including in-app purchase support ([Docker
     image](https://hub.docker.com/repository/docker/overhide/armadietto))
+  - [RSilo](https://github.com/jonocodes/RSilo) is a remoteStorage server
+    for Cloudflare Workers, storing data in R2 with D1 for metadata. It is
+    designed as a single-user server for personal use, though multi-user is
+    supported. It includes a web file manager and OAuth server.
 
 ## Integrate into existing systems
 
@@ -32,6 +36,11 @@
   - [remotestorage-server](https://www.npmjs.org/package/remotestorage-server)
     is a Node.js module, which can be used as basis for your own
     remoteStorage server, implementing the core HTTP behavior.
+  - [remoteStorage](https://apps.nextcloud.com/apps/remotestorage) is a
+    Nextcloud app that makes Nextcloud a remoteStorage server. App data is
+    stored as ordinary files in the user's Nextcloud. Tested against
+    Nextcloud 34 and 35 and the community API test suite
+    ([source](https://github.com/jonocodes/nextcloud-remotestorage)).
 
 ## Create a new implementation
 
